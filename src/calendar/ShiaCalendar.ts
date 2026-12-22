@@ -20,7 +20,7 @@ const OFFICIAL_DAYS_IN_MONTH: Readonly<Record<number, readonly number[]>> = {
 	1446: [30, 30, 30, 29, 30, 30, 29, 30, 29, 29, 29, 30],
 	1447: [29, 30, 30, 29, 30, 30, 30, 29, 30, 29, 29, 29],
 	// The last months are a forecast until they are announced.
-	1448: [30, 29, 30, 29, 30, 30, 30, 29, 30, 30, 29, 29],
+	1448: [30, 29, 30, 29, 30, 30, 30, 29, 30, 29, 30, 29],
 };
 
 /** Julian day of the first day of each year. */
