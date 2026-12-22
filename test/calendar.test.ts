@@ -78,6 +78,8 @@ describe('shia dates of the official calendar', () => {
 		['1401/04/19', '1443/12/10'],
 		['1401/05/30', '1444/01/23'],
 		['1403/06/14', '1446/02/30'],
+		['1406/01/19', '1448/11/01'],
+		['1406/02/18', '1448/12/01'],
 	])('jalali %s is shia %s', (jalali, shia) => {
 		expect(make().jalali().parse(pattern, jalali).shia().format(pattern)).toBe(shia);
 		expect(make().shia().parse(pattern, shia).jalali().format(pattern)).toBe(jalali);
